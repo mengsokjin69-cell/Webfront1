@@ -1,0 +1,432 @@
+bodyf{
+    margin: 0;
+    padding: 0;
+}
+.header-container-full{
+    width: 100%;
+    height: 100px;
+    /*background-color: palegoldenrod;*/
+}
+.header-container-full .logo{
+    width: 20%;
+    height: 100%;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo img{
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+.header-container-full .menu{
+    width: 60%;
+    height: 100%;
+    float: left;
+}
+.menu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.menu ul li{
+    float: right;
+}
+.menu ul li a{
+    display: block;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 30px 32px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: black;
+}
+.header-container-full .icon{
+    width: 20%;
+    height: 100%;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 32px;
+}
+.header-container-full .icon .fa-heart{
+    margin-right: 20px;
+}
+.Homepage-container{
+    width: 100%;
+    overflow: hidden; 
+    /*min-height: 100vh;
+    background-color: black;*/
+}
+.Shopping-tool{
+    width: 100%;
+    height: 320px;
+    margin-top: 50px;
+    /*background-color: gray;*/
+}
+.Shopping-tool .container{
+    width: 50%;
+    height: 100%;
+    margin: auto;
+   /* background-color: palevioletred;*/
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; /* for put 2 box in culom and secode box got row and have space su*/
+    justify-content: space-between;
+}
+.container .title{
+    width: 100%;
+    height: 30%;
+    /*background-color: aqua;*/
+    
+    font-weight: 300;
+    font-size: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container .tool-item{
+    width: 24%;
+    height: 70%;
+    /*background-color: gold;*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.container .tool-item .fa-car,a{
+    font-size: 25px;
+    text-transform: uppercase;
+}
+.tool-item a{
+    color: black;
+    font-size: 23px;
+}
+.hr{
+    width: 80%;
+    transform: translateX(120px);
+}
+.vehicles-container{
+    width: 80%;
+    overflow: hidden;
+    margin: 50px auto;
+    /*background-color: red;*/
+}
+.vehicles-container .vehicles-title{
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 100px;
+}
+.vehicles-container .car-model{
+    width: 100%;
+    height: 620px;
+    /*background-color: blue;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.vehicles-container .car-model .box{
+    width: 33%;
+    height: 100%;
+    /*background-color: green;*/
+}
+.car-model .box .image{
+    width: 100%;
+    height: 70%;
+    background-color: black;
+    overflow: hidden;
+}
+.car-model .box .image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.car-model .box .image img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.car-model .box .img-title{
+    width: 100%;
+    height: 28%;
+    margin-top: 2%;
+}
+.car-model .box .img-title p{
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+}
+.car-model .box .img-title .btn-lern-more{
+    width: 150px;
+    height: 50px;
+    border: 2px solid black;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(250px);
+}
+.car-model .box .img-title .btn-lern-more:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+.hr{
+    width: 90%;
+    transform: translateX(150px);
+}
+
+.Explore-container{
+    width: 100%;
+    margin-top: 30px;
+    height: 300px;
+    /*background-color: pink;*/
+}
+.Explore-container .title{
+    width: 100%;
+    height: 20%;
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.Explore-container .menu{
+    width: 100%;
+    height: 20%;
+    /*background-color: green;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Explore-container .menu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.Explore-container .menu ul li{
+    display: inline-block;
+}
+.Explore-container .menu ul li a{
+    display: block;
+    padding: 20px 30px;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    color: black;
+}
+
+.Explore-container .car-model{
+    width: 100%;
+    height: 65%;
+    /*background-color: yellow;*/
+    display: flex;
+    flex-direction: row;
+}
+.Explore-container .car-model .car{
+    width: 10%;
+    height: 100%;
+}
+.Explore-container .car-model .car img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.car-review{
+    width: 100%;
+    height: 800px;
+    background-image: url(img/mountain.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.car-review .car-name {
+    width: 50%;
+    height: 100%;
+   /* background-color: yellow;*/
+    float: left;
+}
+.car-review .car-name .title{
+    width: 100px;
+    height: 30px;
+    margin-left: 150px;
+    margin-top: 280px;
+    font-size: 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: white;
+}
+.car-review .car-pic {
+    width: 50%;
+    height: 100%;
+    /*background-color: green;*/
+    float: left;
+}
+.car-review .car-pic img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translateY(190px);
+}
+
+ .btn-lernmore{
+    width: 200px;
+    height: 70px;
+    border: 2px solid black;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(150px);
+    float: left;
+    margin-right: 5px;
+    margin-top: 170px;
+}
+ .btn-lernmore:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.LX-700H-container{
+    width: 100%;
+    overflow: hidden;
+    /*background-color: aqua;*/
+    margin-top: 80px;
+}
+.LX-700H-container .title{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.LX-700H-container .title h4,p{
+    text-align: center;
+    font-size: 40px;
+}
+.LX-700H-container .image-fo-vehicle{
+    width: 100%;
+    /*background-color: yellow;*/
+    margin-top: 50px;
+}
+.LX-700H-container .image-fo-vehicle .pic img{
+    width: 100%;
+}
+.LX-700H-container .btn{
+    width: 100%;
+    height: 10%;
+}
+.LX-700H-container .image-fo-vehicle .btn .btn1-lern1-more1{
+    width: 280px;
+    height: 80px;
+    border: 2px solid black;
+    text-transform: uppercase;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.LX-700H-container .image-fo-vehicle .btn .btn1-lern1-more1:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.FUTURE-container{
+    width: 100%;
+    
+    overflow: hidden;
+    /*background-color: yellow;*/
+    margin-top: 30px;
+}
+.FUTURE-container .subtitle{
+    width: 100%;
+    height: 120px;
+    /*background-color: green;*/
+    font-size: 40PX;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+.FUTURE-container .limited-car{
+    width: 100%;
+    height: 700px;
+    /*background-color: palevioletred;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.FUTURE-container .limited-car .car-logo{
+    width: 33%;
+    height: 100%;
+    /*background-color: palegreen;*/
+    overflow: hidden;
+    position: relative; /*use with position:absolute*/
+}
+.FUTURE-container .limited-car .car-logo img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    
+}
+.FUTURE-container .limited-car .car-logo img:hover{
+    transform: scale(1.1);
+}
+.FUTURE-container .limited-car .car-logo .top{
+    width: 100%;
+    height: 49%;
+    background-color: yellow;
+    margin-bottom: 1%;
+    transform: translateY(0px);
+    overflow: hidden;
+}
+.FUTURE-container .limited-car .car-logo .button{
+    width: 100%;
+    height: 49%;
+    background-color: goldenrod;
+    transform: translateY(5.8px);
+    overflow: hidden;
+}
+.FUTURE-container .limited-car .car-logo .box-subtitle{
+    width: 100%;
+    height: 150px;
+    /*background-color: black;*/
+    position: absolute; /*use with position:re;ative*/
+    z-index: 1; /* for let the background black no reaction */
+    bottom: 0;
+}
+.FUTURE-container .limited-car .car-logo .box-subtitle h4{
+    font-size: 35px;
+    text-align: center;
+    color: white;
+}
+.FUTURE-container .limited-car .car-logo .box-subtitle .btn-lern-more2{
+    width: 240px;
+    height: 70px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    margin: auto;
+    margin-top: 15px;
+    font-weight: bolder;
+}
+.FUTURE-container .limited-car .car-logo:hover .box-subtitle .btn-lern-more2{
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
